@@ -1,0 +1,29 @@
+# GitaSaarthi Codebase Architecture Notes Index
+
+Ordered queue for the daily codebase study automation (one `[ ]` module documented per run):
+
+- [x] `api/index.py` -> [`api-index.md`](./api-index.md) (2026-11-29)
+- [ ] `server.py` -> `server.md`
+- [ ] `db_turso.py` -> `db-turso.md`
+- [ ] `check.py` -> `check.md`
+- [ ] `js/understand.js` -> `js-understand.md`
+- [ ] `js/dialogue.js` -> `js-dialogue.md`
+- [ ] `js/gita_knowledge.js` -> `js-gita-knowledge.md`
+- [ ] `js/gemini_service.js` -> `js-gemini-service.md`
+- [ ] `js/merge.js` -> `js-merge.md`
+- [ ] `js/account.js` -> `js-account.md`
+- [ ] `js/app.js` -> `js-app.md`
+- [ ] `js/curated_wisdom.js` -> `js-curated-wisdom.md`
+- [ ] `js/audio_synth.js` -> `js-audio-synth.md`
+- [ ] `js/site.js` -> `js-site.md`
+- [ ] `js/theme.js` -> `js-theme.md`
+- [ ] `js/login.js` -> `js-login.md`
+- [ ] `js/intro.js` -> `js-intro.md`
+- [ ] `js/dashboard-boot.js` -> `js-dashboard-boot.md`
+- [ ] `js/admin-boot.js` -> `js-admin-boot.md`
+- [ ] `js/plate.js` -> `js-plate.md`
+- [ ] `js/effects.js` -> `js-effects.md`
+- [ ] `js/thought-line.js` -> `js-thought-line.md`
+- [ ] `scripts/demo.py` -> `scripts-demo.md`
+- [ ] `scripts/seed_demo_users.py` -> `scripts-seed-demo-users.md`
+- [ ] `scripts/copy_to_turso.py` -> `scripts-copy-to-turso.md`
