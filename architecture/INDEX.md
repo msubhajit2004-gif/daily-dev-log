@@ -3,7 +3,7 @@
 Ordered queue for the daily codebase study automation (one `[ ]` module documented per run):
 
 - [x] `api/index.py` -> [`api-index.md`](./api-index.md) (2026-11-29)
-- [ ] `server.py` -> `server.md`
+- [x] `server.py` -> [`server.md`](./server.md) (2026-11-30)
 - [ ] `db_turso.py` -> `db-turso.md`
 - [ ] `check.py` -> `check.md`
 - [ ] `js/understand.js` -> `js-understand.md`
