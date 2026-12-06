@@ -7,7 +7,7 @@ Ordered queue for the daily codebase study automation (one `[ ]` module document
 - [x] `db_turso.py` -> [`db-turso.md`](./db-turso.md) (2026-12-02)
 - [x] `check.py` -> [`check.md`](./check.md) (2026-12-02)
 - [x] `js/understand.js` -> [`js-understand.md`](./js-understand.md) (2026-12-03)
-- [ ] `js/dialogue.js` -> `js-dialogue.md`
+- [x] `js/dialogue.js` -> [`js-dialogue.md`](./js-dialogue.md) (2026-12-06)
 - [ ] `js/gita_knowledge.js` -> `js-gita-knowledge.md`
 - [ ] `js/gemini_service.js` -> `js-gemini-service.md`
 - [ ] `js/merge.js` -> `js-merge.md`
