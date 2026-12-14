@@ -9,7 +9,7 @@ Ordered queue for the daily codebase study automation (one `[ ]` module document
 - [x] `js/understand.js` -> [`js-understand.md`](./js-understand.md) (2026-12-03)
 - [x] `js/dialogue.js` -> [`js-dialogue.md`](./js-dialogue.md) (2026-12-06)
 - [x] `js/gita_knowledge.js` -> [`js-gita-knowledge.md`](./js-gita-knowledge.md) (2026-12-08)
-- [ ] `js/gemini_service.js` -> `js-gemini-service.md`
+- [x] `js/gemini_service.js` -> [`js-gemini-service.md`](./js-gemini-service.md) (2026-12-14)
 - [ ] `js/merge.js` -> `js-merge.md`
 - [ ] `js/account.js` -> `js-account.md`
 - [ ] `js/app.js` -> `js-app.md`
