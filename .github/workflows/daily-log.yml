@@ -1,0 +1,47 @@
+name: Daily Dev Log
+
+on:
+  schedule:
+    - cron: '30 6 * * *' # 12:00 PM IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-log:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update daily log
+        env:
+          TZ: Asia/Kolkata
+        run: |
+          DATE=$(date +%Y-%m-%d)
+          TIME=$(date +%H:%M:%S)
+          mkdir -p logs
+          LOG_FILE="logs/${DATE}.md"
+
+          if [ ! -f "$LOG_FILE" ]; then
+            echo "# Daily Dev Log — ${DATE}" > "$LOG_FILE"
+            echo "" >> "$LOG_FILE"
+          fi
+
+          echo "- Check-in at ${TIME} IST (GitHub Actions)" >> "$LOG_FILE"
+
+      - name: Commit and push
+        env:
+          TZ: Asia/Kolkata
+        run: |
+          DATE=$(date +%Y-%m-%d)
+          git config user.name "msubhajit2004-gif"
+          git config user.email "243178268+msubhajit2004-gif@users.noreply.github.com"
+          git add logs/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(log): ${DATE} daily check-in"
+          git push
