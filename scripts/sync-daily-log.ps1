@@ -17,11 +17,9 @@ if (-not (Test-Path $logFile)) {
     Set-Content -Path $logFile -Value "# Daily Dev Log — $today`r`n" -Encoding UTF8
 }
 
-Add-Content -Path $logFile -Value "- Local sync check-in at $now IST" -Encoding UTF8
-
-git add logs/
-git diff --cached --quiet
-if ($LASTEXITCODE -ne 0) {
-    git commit -m "chore(log): $today local daily sync"
-    git push origin main
+for ($i = 1; $i -le 10; $i++) {
+    Add-Content -Path $logFile -Value "- Local sync check-in #$i at $now IST" -Encoding UTF8
+    git add logs/
+    git commit -m "chore(log): $today local daily sync #$i"
 }
+git push origin main
